@@ -21,6 +21,35 @@ i.e. if an entity is missing the *_id* parameter you will find this in the error
 
 ```Target entity _id missing or is of invalid type``` 
 
+In the Execution log you are also able to see if any entities didn't get processed, changes etc. 
+
+```
+{
+  "event_type": "pump-completed",
+  "metrics": {
+    "entities": {
+      "changes_last_run": 0,
+      "entities_last_run": 0,
+      "entities_per_second": 0,
+      "number_of_dead_entities_last_run": 0,
+      "number_of_failed_retries_last_run": 0,
+      "read_errors_last_run": 0,
+      "sink_time": 0,
+      "source_time": 0.0030621029436588287,
+      "total_changed_entities": 0,
+      "total_entities": 0,
+      "transform_time": 0,
+      "write_errors_last_run": 0
+    },
+    "number_of_runs": 0,
+    "runs": {
+      "success": 3394
+    }
+  },
+  "next_interval": 31.461
+}
+```
+
 ## How does rescans work
 
 A Pump in Sesam is a scheduler that handles the mechanics of 'pumping' data from a source to a sink. It runs periodically or on a 'cron' schedule and reads entities from a data source and writes them to a data sink.
